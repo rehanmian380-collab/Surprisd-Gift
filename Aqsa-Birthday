@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Aqsa 🎉</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap');* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 24px;
+  padding: 32px 28px;
+  max-width: 420px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+  animation: fadeIn 1.5s ease;
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 42px;
+  margin: 0 0 10px;
+  color: #ff4d6d;
+}
+
+h2 {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 0 18px;
+  color: #333;
+}
+
+p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+.highlight {
+  color: #ff4d6d;
+  font-weight: 600;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 22px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff4d6d, #ff758f);
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 10px 20px rgba(255,77,109,0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(255,77,109,0.5);
+}
+
+.footer {
+  margin-top: 22px;
+  font-size: 13px;
+  color: #666;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* floating hearts */
+.heart {
+  position: absolute;
+  bottom: -20px;
+  width: 18px;
+  height: 18px;
+  background: #ff4d6d;
+  transform: rotate(45deg);
+  animation: float 8s infinite ease-in;
+  opacity: 0.7;
+  z-index: 1;
+}
+.heart::before,
+.heart::after {
+  content: '';
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background: #ff4d6d;
+  border-radius: 50%;
+}
+.heart::before { top: -9px; left: 0; }
+.heart::after { left: -9px; top: 0; }
+
+@keyframes float {
+  0% { transform: translateY(0) rotate(45deg); opacity: 0; }
+  10% { opacity: 0.8; }
+  100% { transform: translateY(-110vh) rotate(45deg); opacity: 0; }
+}
+
+/* fireworks */
+.firework {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background: #fff;
+  border-radius: 50%;
+  animation: explode 1.5s ease-out infinite;
+  opacity: 0;
+}
+
+@keyframes explode {
+  0% { transform: scale(0); opacity: 1; }
+  100% { transform: scale(25); opacity: 0; }
+}
+
+  </style>
+</head>
+<body>  <!-- Background music -->  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/audio/2022/10/03/audio_4a9e9f9b5a.mp3" type="audio/mpeg">
+  </audio>  <!-- Floating hearts -->  <div class="heart" style="left: 10%; animation-duration: 7s;"></div>
+  <div class="heart" style="left: 25%; animation-duration: 9s;"></div>
+  <div class="heart" style="left: 45%; animation-duration: 8s;"></div>
+  <div class="heart" style="left: 65%; animation-duration: 10s;"></div>
+  <div class="heart" style="left: 85%; animation-duration: 11s;"></div>  <div class="card">
+    <h1>Happy Birthday Aqsa 🎂</h1>
+    <h2>8 January 2026 — Your First Birthday With Me</h2><p>
+  My dearest <span class="highlight">Aqsa</span>,<br /><br />
+  Today isn’t just your birthday — it’s a celebration of the day the world became more beautiful.
+  Having my first chance to celebrate <span class="highlight">you</span> like this means everything to me.
+</p>
+
+<p>
+  You make my ordinary days feel special, my silence feel peaceful,
+  and my heart feel at home. I’m grateful for you — today and always.
+</p>
+
+<p class="highlight">You are my today, my tomorrow, and my forever.</p>
+
+<a class="btn" onclick="showLove()">Tap for a Surprise 💖</a>
+
+<div class="footer">
+  With all my love,<br />
+  <strong>Rehan</strong>
+</div>
+
+  </div>  <script>
+    function showLove() {
+      alert("Aqsa ❤️\n\nThis is only the beginning of many birthdays together.\nI promise to love you more with every year.\n\n— Yours, Rehan");
+    }
+
+    // random fireworks
+    setInterval(() => {
+      const fw = document.createElement('div');
+      fw.className = 'firework';
+      fw.style.left = Math.random() * window.innerWidth + 'px';
+      fw.style.top = Math.random() * window.innerHeight + 'px';
+      document.body.appendChild(fw);
+      setTimeout(() => fw.remove(), 1500);
+    }, 1200);
+  </script></body>
+</html>
